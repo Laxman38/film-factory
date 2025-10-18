@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+    background: #0f0f0f;
+    color: #fff;
+}
+
+input,
+textarea{
+    color: white
+}
+
+select option{
+    color: black;
+}
